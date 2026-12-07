@@ -17095,6 +17095,7 @@ FM,U2,Euro area,ECB main refinancing rate,ECB_MRR,PCT,ECB policy rates,2026-12-0
 FM,U2,Euro area,ECB main refinancing rate,ECB_MRR,PCT,ECB policy rates,2026-12-04,2.65
 FM,U2,Euro area,ECB main refinancing rate,ECB_MRR,PCT,ECB policy rates,2026-12-05,2.65
 FM,U2,Euro area,ECB main refinancing rate,ECB_MRR,PCT,ECB policy rates,2026-12-06,2.65
+FM,U2,Euro area,ECB main refinancing rate,ECB_MRR,PCT,ECB policy rates,2026-12-07,2.65
 FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2010-01-01,0.25
 FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2010-01-02,0.25
 FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2010-01-03,0.25
@@ -23279,6 +23280,7 @@ FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2026-12-0
 FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2026-12-04,2.5
 FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2026-12-05,2.5
 FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2026-12-06,2.5
+FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2026-12-07,2.5
 FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2010-01-01,1.75
 FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2010-01-02,1.75
 FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2010-01-03,1.75
@@ -29463,6 +29465,7 @@ FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2026-12-0
 FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2026-12-04,2.9
 FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2026-12-05,2.9
 FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2026-12-06,2.9
+FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2026-12-07,2.9
 MIR,U2,Euro area,NFC lending rate — new business,NFC_rate_new,PCT,Interest rates,2010-01,2.78
 MIR,U2,Euro area,NFC lending rate — new business,NFC_rate_new,PCT,Interest rates,2010-02,2.77
 MIR,U2,Euro area,NFC lending rate — new business,NFC_rate_new,PCT,Interest rates,2010-03,2.75
@@ -43209,198 +43212,6 @@ ICP,PT,Portugal,HICP — energy,HICP_energy,PCT,Inflation,2025-09,0.4
 ICP,PT,Portugal,HICP — energy,HICP_energy,PCT,Inflation,2025-10,-1.2
 ICP,PT,Portugal,HICP — energy,HICP_energy,PCT,Inflation,2025-11,-0.7
 ICP,PT,Portugal,HICP — energy,HICP_energy,PCT,Inflation,2025-12,-2.4
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2010-01,11.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2010-02,9.3
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2010-03,13.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2010-04,14.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2010-05,12.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2010-06,7.8
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2010-07,9.8
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2010-08,7.8
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2010-09,10.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2010-10,10.3
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2010-11,9.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2010-12,14.8
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2011-01,17.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2011-02,18.4
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2011-03,17.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2011-04,15.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2011-05,14.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2011-06,15.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2011-07,14.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2011-08,14.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2011-09,15.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2011-10,14.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2011-11,14.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2011-12,8.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2012-01,6.6
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2012-02,7.4
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2012-03,5.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2012-04,5.3
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2012-05,3.4
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2012-06,1.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2012-07,2.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2012-08,4.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2012-09,5.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2012-10,5.6
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2012-11,2.4
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2012-12,2.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2013-01,0.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2013-02,0.6
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2013-03,-0.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2013-04,-2.3
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2013-05,-1.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2013-06,1.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2013-07,1.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2013-08,-0.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2013-09,-1.6
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2013-10,-2.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2013-11,-1.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2013-12,0.4
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2014-01,0.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2014-02,-1.3
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2014-03,-2.4
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2014-04,-1.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2014-05,-0.6
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2014-06,-0.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2014-07,-0.8
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2014-08,-1.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2014-09,-2.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2014-10,-1.8
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2014-11,-2.6
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2014-12,-6.4
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2015-01,-10.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2015-02,-8.9
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2015-03,-5.9
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2015-04,-4.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2015-05,-3.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2015-06,-3.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2015-07,-4.6
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2015-08,-5.4
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2015-09,-8.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2015-10,-8.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2015-11,-5.8
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2015-12,-4.4
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2016-01,-2.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2016-02,-5.6
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2016-03,-6.8
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2016-04,-6.8
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2016-05,-6.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2016-06,-5.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2016-07,-6.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2016-08,-6.3
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2016-09,-2.4
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2016-10,1.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2016-11,-0.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2016-12,4.3
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2017-01,8.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2017-02,10.9
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2017-03,8.8
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2017-04,8.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2017-05,5.3
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2017-06,2.6
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2017-07,4.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2017-08,5.6
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2017-09,5.9
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2017-10,2.8
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2017-11,5.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2017-12,1.3
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2018-01,0.4
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2018-02,-0.8
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2018-03,-0.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2018-04,1.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2018-05,4.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2018-06,6.3
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2018-07,6.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2018-08,7.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2018-09,7.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2018-10,9.9
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2018-11,8.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2018-12,5.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2019-01,2.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2019-02,4.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2019-03,6.8
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2019-04,7.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2019-05,5.9
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2019-06,3.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2019-07,2.9
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2019-08,1.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2019-09,1.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2019-10,-0.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2019-11,-1.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2019-12,3.9
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2020-01,4.9
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2020-02,2.6
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2020-03,-3.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2020-04,-8.9
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2020-05,-11.8
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2020-06,-8.4
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2020-07,-6.3
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2020-08,-4.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2020-09,-5.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2020-10,-5.3
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2020-11,-7.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2020-12,-5.9
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2021-01,-3.8
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2021-02,0.3
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2021-03,5.9
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2021-04,10.4
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2021-05,13.9
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2021-06,10.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2021-07,9.8
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2021-08,9.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2021-09,10.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2021-10,15.6
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2021-11,20.3
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2021-12,16.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2022-01,24.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2022-02,24.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2022-03,34.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2022-04,29.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2022-05,32.4
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2022-06,40.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2022-07,34.8
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2022-08,29.9
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2022-09,31.9
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2022-10,27.4
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2022-11,34.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2022-12,28.3
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2023-01,21.3
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2023-02,16.9
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2023-03,3.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2023-04,5.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2023-05,0.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2023-06,-6.8
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2023-07,-4.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2023-08,-7.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2023-09,-4.9
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2023-10,-9.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2023-11,-16.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2023-12,-11.4
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2024-01,-13.3
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2024-02,-9.4
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2024-03,-9.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2024-04,-8.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2024-05,-8.0
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2024-06,-8.9
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2024-07,-8.6
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2024-08,-5.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2024-09,-10.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2024-10,-4.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2024-11,-5.3
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2024-12,-4.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2025-01,-5.1
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2025-02,-7.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2025-03,-5.6
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2025-04,-6.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2025-05,-5.5
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2025-06,-6.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2025-07,-5.6
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2025-08,-3.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2025-09,2.7
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2025-10,-3.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2025-11,0.2
-ICP,FI,Finland,HICP — energy,HICP_energy,PCT,Inflation,2025-12,0.8
 ICP,GR,Greece,HICP — energy,HICP_energy,PCT,Inflation,2010-01,20.0
 ICP,GR,Greece,HICP — energy,HICP_energy,PCT,Inflation,2010-02,24.9
 ICP,GR,Greece,HICP — energy,HICP_energy,PCT,Inflation,2010-03,36.0
@@ -45897,6 +45708,198 @@ ICP,GR,Greece,HICP — services,HICP_services,PCT,Inflation,2025-09,3.4
 ICP,GR,Greece,HICP — services,HICP_services,PCT,Inflation,2025-10,2.8
 ICP,GR,Greece,HICP — services,HICP_services,PCT,Inflation,2025-11,4.7
 ICP,GR,Greece,HICP — services,HICP_services,PCT,Inflation,2025-12,4.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2010-01,-0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2010-02,-0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2010-03,0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2010-04,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2010-05,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2010-06,0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2010-07,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2010-08,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2010-09,0.9
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2010-10,0.8
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2010-11,0.8
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2010-12,0.7
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2011-01,0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2011-02,0.0
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2011-03,0.8
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2011-04,1.0
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2011-05,1.0
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2011-06,0.9
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2011-07,-0.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2011-08,0.0
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2011-09,1.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2011-10,1.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2011-11,1.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2011-12,1.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2012-01,1.0
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2012-02,1.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2012-03,1.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2012-04,1.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2012-05,1.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2012-06,1.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2012-07,1.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2012-08,1.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2012-09,1.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2012-10,1.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2012-11,1.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2012-12,1.0
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2013-01,0.8
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2013-02,0.8
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2013-03,1.0
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2013-04,0.8
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2013-05,0.8
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2013-06,0.7
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2013-07,0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2013-08,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2013-09,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2013-10,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2013-11,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2013-12,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2014-01,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2014-02,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2014-03,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2014-04,0.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2014-05,0.0
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2014-06,-0.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2014-07,-0.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2014-08,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2014-09,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2014-10,-0.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2014-11,-0.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2014-12,0.0
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2015-01,-0.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2015-02,-0.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2015-03,0.0
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2015-04,0.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2015-05,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2015-06,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2015-07,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2015-08,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2015-09,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2015-10,0.6
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2015-11,0.6
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2015-12,0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2016-01,0.7
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2016-02,0.7
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2016-03,0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2016-04,0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2016-05,0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2016-06,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2016-07,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2016-08,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2016-09,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2016-10,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2016-11,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2016-12,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2017-01,0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2017-02,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2017-03,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2017-04,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2017-05,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2017-06,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2017-07,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2017-08,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2017-09,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2017-10,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2017-11,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2017-12,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2018-01,0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2018-02,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2018-03,0.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2018-04,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2018-05,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2018-06,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2018-07,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2018-08,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2018-09,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2018-10,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2018-11,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2018-12,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2019-01,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2019-02,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2019-03,0.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2019-04,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2019-05,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2019-06,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2019-07,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2019-08,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2019-09,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2019-10,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2019-11,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2019-12,0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2020-01,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2020-02,0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2020-03,0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2020-04,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2020-05,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2020-06,0.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2020-07,1.6
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2020-08,-0.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2020-09,-0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2020-10,-0.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2020-11,-0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2020-12,-0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2021-01,1.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2021-02,1.0
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2021-03,0.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2021-04,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2021-05,0.7
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2021-06,1.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2021-07,0.7
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2021-08,2.6
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2021-09,2.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2021-10,2.0
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2021-11,2.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2021-12,2.9
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2022-01,2.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2022-02,3.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2022-03,3.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2022-04,3.8
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2022-05,4.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2022-06,4.3
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2022-07,4.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2022-08,5.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2022-09,5.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2022-10,6.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2022-11,6.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2022-12,6.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2023-01,6.7
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2023-02,6.8
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2023-03,6.6
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2023-04,6.2
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2023-05,5.8
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2023-06,5.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2023-07,5.0
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2023-08,4.7
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2023-09,4.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2023-10,3.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2023-11,2.9
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2023-12,2.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2024-01,2.0
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2024-02,1.6
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2024-03,1.1
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2024-04,0.9
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2024-05,0.7
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2024-06,0.7
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2024-07,0.7
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2024-08,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2024-09,0.4
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2024-10,0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2024-11,0.6
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2024-12,0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2025-01,0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2025-02,0.6
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2025-03,0.6
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2025-04,0.6
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2025-05,0.6
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2025-06,0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2025-07,0.8
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2025-08,0.8
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2025-09,0.8
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2025-10,0.6
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2025-11,0.5
+ICP,U2,Euro area,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2025-12,0.4
 ICP,DE,Germany,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2010-01,0.6
 ICP,DE,Germany,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2010-02,0.5
 ICP,DE,Germany,HICP — goods excl. energy,HICP_goods,PCT,Inflation,2010-03,0.3
@@ -49184,53 +49187,6 @@ CBD2,U2,Euro area,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data
 CBD2,U2,Euro area,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2025-Q4,11.738672226240457
 CBD2,U2,Euro area,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2026-Q1,11.605851746390403
 CBD2,U2,Euro area,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2026-Q2,11.74553854399623
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2014-Q4,9.671554343640777
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2015-Q1,9.394541248548109
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2015-Q2,9.988578952776257
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2015-Q3,9.924012613873385
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2015-Q4,10.238332954695773
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2016-Q1,9.786743333018423
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2016-Q2,10.121566138240025
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2016-Q3,10.262567298569248
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2016-Q4,10.429676996221266
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2017-Q1,10.282504045337024
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2017-Q2,10.808849396926187
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2017-Q3,11.2535374468355
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2017-Q4,11.345092444204456
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2018-Q1,10.80011947037761
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2018-Q2,11.150764941406079
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2018-Q3,11.149874192791813
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2018-Q4,11.026555345342327
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2019-Q1,10.889308682746547
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2019-Q2,10.445310254872151
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2019-Q3,10.275580501736208
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2019-Q4,10.52390833445349
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2020-Q1,10.130315502022476
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2020-Q2,10.690874257934448
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2020-Q3,10.915979170842444
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2020-Q4,10.931650406074212
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2021-Q1,10.777430855646656
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2021-Q2,10.811094981881244
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2021-Q3,10.743296013380228
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2021-Q4,10.702463690720721
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2022-Q1,10.285974946739222
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2022-Q2,10.37917587152979
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2022-Q3,10.159796496828964
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2022-Q4,10.688346353129925
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2023-Q1,10.726369636509387
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2023-Q2,11.002407942819143
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2023-Q3,11.021717373839339
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2023-Q4,11.719140934048532
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2024-Q1,11.748257060028987
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2024-Q2,12.178235913035323
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2024-Q3,12.202909364033534
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2024-Q4,12.379409027506455
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2025-Q1,11.551054341761272
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2025-Q2,11.97170818506795
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2025-Q3,12.107981475268694
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2025-Q4,11.962279509609523
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2026-Q1,11.771797569780475
-CBD2,DE,Germany,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2026-Q2,12.191103309578459
 CBD2,FR,France,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2014-Q4,7.242692725627554
 CBD2,FR,France,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2015-Q1,7.310165166523321
 CBD2,FR,France,Leverage ratio (%),leverage_ratio,PCT,Supervisory banking data,2015-Q2,7.563977828752961
