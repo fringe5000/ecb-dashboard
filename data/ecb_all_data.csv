@@ -17105,6 +17105,7 @@ FM,U2,Euro area,ECB main refinancing rate,ECB_MRR,PCT,ECB policy rates,2026-12-1
 FM,U2,Euro area,ECB main refinancing rate,ECB_MRR,PCT,ECB policy rates,2026-12-14,2.65
 FM,U2,Euro area,ECB main refinancing rate,ECB_MRR,PCT,ECB policy rates,2026-12-15,2.65
 FM,U2,Euro area,ECB main refinancing rate,ECB_MRR,PCT,ECB policy rates,2026-12-16,2.65
+FM,U2,Euro area,ECB main refinancing rate,ECB_MRR,PCT,ECB policy rates,2026-12-17,2.65
 FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2010-01-01,0.25
 FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2010-01-02,0.25
 FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2010-01-03,0.25
@@ -23299,6 +23300,7 @@ FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2026-12-1
 FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2026-12-14,2.5
 FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2026-12-15,2.5
 FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2026-12-16,2.5
+FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2026-12-17,2.5
 FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2010-01-01,1.75
 FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2010-01-02,1.75
 FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2010-01-03,1.75
@@ -29493,6 +29495,7 @@ FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2026-12-1
 FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2026-12-14,2.9
 FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2026-12-15,2.9
 FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2026-12-16,2.9
+FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2026-12-17,2.9
 MIR,U2,Euro area,NFC lending rate — new business,NFC_rate_new,PCT,Interest rates,2010-01,2.78
 MIR,U2,Euro area,NFC lending rate — new business,NFC_rate_new,PCT,Interest rates,2010-02,2.77
 MIR,U2,Euro area,NFC lending rate — new business,NFC_rate_new,PCT,Interest rates,2010-03,2.75
@@ -38631,198 +38634,6 @@ ICP,PT,Portugal,HICP — all items,HICP_all,PCT,Inflation,2025-09,1.9
 ICP,PT,Portugal,HICP — all items,HICP_all,PCT,Inflation,2025-10,2.0
 ICP,PT,Portugal,HICP — all items,HICP_all,PCT,Inflation,2025-11,2.1
 ICP,PT,Portugal,HICP — all items,HICP_all,PCT,Inflation,2025-12,2.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2010-01,1.6
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2010-02,1.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2010-03,1.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2010-04,1.6
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2010-05,1.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2010-06,1.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2010-07,1.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2010-08,1.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2010-09,1.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2010-10,2.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2010-11,2.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2010-12,2.8
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2011-01,3.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2011-02,3.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2011-03,3.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2011-04,3.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2011-05,3.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2011-06,3.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2011-07,3.7
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2011-08,3.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2011-09,3.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2011-10,3.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2011-11,3.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2011-12,2.6
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2012-01,3.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2012-02,3.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2012-03,2.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2012-04,3.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2012-05,3.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2012-06,2.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2012-07,3.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2012-08,3.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2012-09,3.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2012-10,3.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2012-11,3.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2012-12,3.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2013-01,2.6
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2013-02,2.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2013-03,2.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2013-04,2.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2013-05,2.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2013-06,2.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2013-07,2.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2013-08,2.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2013-09,1.8
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2013-10,1.7
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2013-11,1.8
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2013-12,1.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2014-01,1.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2014-02,1.6
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2014-03,1.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2014-04,1.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2014-05,1.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2014-06,1.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2014-07,1.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2014-08,1.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2014-09,1.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2014-10,1.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2014-11,1.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2014-12,0.6
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2015-01,-0.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2015-02,-0.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2015-03,0.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2015-04,-0.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2015-05,0.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2015-06,0.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2015-07,-0.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2015-08,-0.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2015-09,-0.7
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2015-10,-0.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2015-11,-0.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2015-12,-0.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2016-01,0.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2016-02,-0.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2016-03,0.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2016-04,0.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2016-05,0.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2016-06,0.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2016-07,0.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2016-08,0.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2016-09,0.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2016-10,0.6
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2016-11,0.6
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2016-12,1.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2017-01,0.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2017-02,1.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2017-03,0.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2017-04,1.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2017-05,0.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2017-06,0.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2017-07,0.6
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2017-08,0.8
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2017-09,0.8
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2017-10,0.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2017-11,0.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2017-12,0.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2018-01,0.8
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2018-02,0.6
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2018-03,0.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2018-04,0.8
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2018-05,1.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2018-06,1.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2018-07,1.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2018-08,1.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2018-09,1.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2018-10,1.7
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2018-11,1.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2018-12,1.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2019-01,1.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2019-02,1.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2019-03,1.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2019-04,1.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2019-05,1.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2019-06,1.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2019-07,1.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2019-08,1.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2019-09,1.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2019-10,0.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2019-11,0.8
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2019-12,1.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2020-01,1.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2020-02,1.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2020-03,0.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2020-04,-0.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2020-05,-0.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2020-06,0.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2020-07,0.7
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2020-08,0.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2020-09,0.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2020-10,0.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2020-11,0.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2020-12,0.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2021-01,1.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2021-02,0.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2021-03,1.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2021-04,2.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2021-05,2.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2021-06,1.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2021-07,1.8
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2021-08,1.8
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2021-09,2.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2021-10,2.8
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2021-11,3.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2021-12,3.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2022-01,4.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2022-02,4.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2022-03,5.8
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2022-04,5.8
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2022-05,7.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2022-06,8.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2022-07,8.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2022-08,7.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2022-09,8.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2022-10,8.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2022-11,9.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2022-12,8.8
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2023-01,7.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2023-02,8.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2023-03,6.7
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2023-04,6.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2023-05,5.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2023-06,4.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2023-07,4.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2023-08,3.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2023-09,3.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2023-10,2.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2023-11,0.7
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2023-12,1.3
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2024-01,1.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2024-02,1.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2024-03,0.6
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2024-04,0.6
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2024-05,0.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2024-06,0.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2024-07,0.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2024-08,1.1
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2024-09,1.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2024-10,1.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2024-11,1.7
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2024-12,1.6
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2025-01,1.7
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2025-02,1.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2025-03,1.8
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2025-04,1.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2025-05,2.0
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2025-06,1.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2025-07,1.9
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2025-08,2.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2025-09,2.2
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2025-10,1.4
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2025-11,1.5
-ICP,FI,Finland,HICP — all items,HICP_all,PCT,Inflation,2025-12,1.7
 ICP,GR,Greece,HICP — all items,HICP_all,PCT,Inflation,2010-01,2.3
 ICP,GR,Greece,HICP — all items,HICP_all,PCT,Inflation,2010-02,2.9
 ICP,GR,Greece,HICP — all items,HICP_all,PCT,Inflation,2010-03,3.9
