@@ -191,16 +191,17 @@ BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,
 BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2025-10,5258125.289821
 BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2025-11,5277722.649273001
 BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2025-12,5278316.94238974
-BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-01,5294228.479885
-BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-02,5323049.627112
-BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-03,5355016.065247
+BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-01,5294306.479885
+BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-02,5323036.627112
+BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-03,5355019.065247
 BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-04,5385706.646066
-BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-05,5409772.12665526
-BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-06,5441023.83621198
-BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-07,5480652.17051093
+BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-05,5409782.12665526
+BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-06,5441066.83621198
+BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-07,5480662.17051093
 BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-08,5463287.59439583
-BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-09,5472903.8880203
-BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,5506504.05353296
+BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-09,5473121.692020301
+BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,5505915.12193296
+BSI,U2,Euro area,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-11,5574298.197281569
 BSI,DE,Germany,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-01,903653.0
 BSI,DE,Germany,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-02,906941.0
 BSI,DE,Germany,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-03,899163.0
@@ -402,7 +403,8 @@ BSI,DE,Germany,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,20
 BSI,DE,Germany,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-07,1380925.0
 BSI,DE,Germany,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-08,1384554.0
 BSI,DE,Germany,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-09,1388610.0
-BSI,DE,Germany,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,1395818.0
+BSI,DE,Germany,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,1394844.0
+BSI,DE,Germany,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-11,1432124.0
 BSI,FR,France,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-01,825874.0
 BSI,FR,France,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-02,825742.0
 BSI,FR,France,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-03,828342.0
@@ -604,7 +606,8 @@ BSI,FR,France,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,202
 BSI,FR,France,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-07,1485004.0
 BSI,FR,France,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-08,1474515.0
 BSI,FR,France,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-09,1473686.0
-BSI,FR,France,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,1488578.0
+BSI,FR,France,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,1488580.0
+BSI,FR,France,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-11,1495934.0
 BSI,IT,Italy,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-01,858101.0
 BSI,IT,Italy,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-02,858621.0
 BSI,IT,Italy,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-03,857229.0
@@ -806,7 +809,8 @@ BSI,IT,Italy,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026
 BSI,IT,Italy,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-07,639276.0
 BSI,IT,Italy,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-08,634138.0
 BSI,IT,Italy,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-09,638235.0
-BSI,IT,Italy,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,637322.0
+BSI,IT,Italy,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,637321.0
+BSI,IT,Italy,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-11,646834.0
 BSI,ES,Spain,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-01,926140.0
 BSI,ES,Spain,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-02,924496.0
 BSI,ES,Spain,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-03,924106.0
@@ -1008,7 +1012,8 @@ BSI,ES,Spain,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026
 BSI,ES,Spain,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-07,508104.0
 BSI,ES,Spain,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-08,501744.0
 BSI,ES,Spain,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-09,507518.0
-BSI,ES,Spain,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,508324.0
+BSI,ES,Spain,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,508643.0
+BSI,ES,Spain,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-11,510836.0
 BSI,NL,Netherlands,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-01,345335.0
 BSI,NL,Netherlands,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-02,347203.0
 BSI,NL,Netherlands,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-03,347967.0
@@ -1211,6 +1216,7 @@ BSI,NL,Netherlands,NFC loans — outstanding,NFC_total,EUR,Bank lending by secto
 BSI,NL,Netherlands,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-08,473781.0
 BSI,NL,Netherlands,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-09,464492.0
 BSI,NL,Netherlands,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,473828.0
+BSI,NL,Netherlands,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-11,477799.0
 BSI,BE,Belgium,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-01,113498.0
 BSI,BE,Belgium,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-02,113643.0
 BSI,BE,Belgium,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-03,113070.0
@@ -1412,7 +1418,8 @@ BSI,BE,Belgium,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,20
 BSI,BE,Belgium,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-07,202828.0
 BSI,BE,Belgium,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-08,202470.0
 BSI,BE,Belgium,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-09,203689.0
-BSI,BE,Belgium,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,203438.0
+BSI,BE,Belgium,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,203588.0
+BSI,BE,Belgium,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-11,204281.0
 BSI,AT,Austria,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-01,154664.0
 BSI,AT,Austria,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-02,154829.0
 BSI,AT,Austria,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-03,155442.0
@@ -1615,6 +1622,7 @@ BSI,AT,Austria,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,20
 BSI,AT,Austria,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-08,247323.0
 BSI,AT,Austria,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-09,248256.0
 BSI,AT,Austria,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,248022.0
+BSI,AT,Austria,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-11,248557.0
 BSI,IE,Ireland,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-01,161849.0
 BSI,IE,Ireland,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-02,159338.0
 BSI,IE,Ireland,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-03,156942.0
@@ -1817,6 +1825,7 @@ BSI,IE,Ireland,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,20
 BSI,IE,Ireland,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-08,59715.0
 BSI,IE,Ireland,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-09,60432.0
 BSI,IE,Ireland,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,62856.0
+BSI,IE,Ireland,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-11,64912.0
 BSI,PT,Portugal,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-01,121898.0
 BSI,PT,Portugal,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-02,122189.0
 BSI,PT,Portugal,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-03,121952.0
@@ -2018,7 +2027,8 @@ BSI,PT,Portugal,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2
 BSI,PT,Portugal,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-07,79598.5
 BSI,PT,Portugal,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-08,78948.46
 BSI,PT,Portugal,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-09,79374.87000000001
-BSI,PT,Portugal,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,79072.62
+BSI,PT,Portugal,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,79049.93
+BSI,PT,Portugal,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-11,79290.39
 BSI,FI,Finland,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-01,56717.0
 BSI,FI,Finland,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-02,57004.0
 BSI,FI,Finland,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-03,57105.0
@@ -2221,6 +2231,7 @@ BSI,FI,Finland,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,20
 BSI,FI,Finland,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-08,114750.0
 BSI,FI,Finland,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-09,115193.0
 BSI,FI,Finland,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,115356.0
+BSI,FI,Finland,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-11,116685.0
 BSI,GR,Greece,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-01,93777.0
 BSI,GR,Greece,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-02,93250.0
 BSI,GR,Greece,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2010-03,93668.0
@@ -2423,6 +2434,7 @@ BSI,GR,Greece,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,202
 BSI,GR,Greece,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-08,84035.0
 BSI,GR,Greece,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-09,85095.0
 BSI,GR,Greece,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-10,84269.0
+BSI,GR,Greece,NFC loans — outstanding,NFC_total,EUR,Bank lending by sector,2026-11,84629.0
 BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-01,-2.691671650676475
 BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-02,-2.422340612267404
 BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-03,-2.372750919065536
@@ -2615,16 +2627,17 @@ BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by
 BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2025-10,2.863598703621628
 BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2025-11,3.0268185769476874
 BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2025-12,2.8065700367093216
-BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-01,2.647726799415384
-BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-02,2.9458369908077486
-BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-03,3.1471654883246103
-BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-04,3.3302893586114157
-BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-05,3.8096853791825813
-BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-06,4.0822365077709755
-BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-07,4.4340268081756395
-BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-08,4.3246981889938585
-BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-09,4.302969555587577
-BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,4.477886851717283
+BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-01,2.649245454685656
+BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-02,2.9455849602391337
+BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-03,3.147226654932278
+BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-04,3.330273741098577
+BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-05,3.8097847917744954
+BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-06,4.082736550494048
+BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-07,4.433931871271657
+BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-08,4.32481377031102
+BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-09,4.306975487175024
+BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,4.461656864406804
+BSI,U2,Euro area,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-11,4.792363197682414
 BSI,DE,Germany,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-01,-3.310299003385131
 BSI,DE,Germany,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-02,-2.876791532603329
 BSI,DE,Germany,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-03,-3.1889028411860476
@@ -2826,7 +2839,8 @@ BSI,DE,Germany,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by s
 BSI,DE,Germany,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-07,2.093023678407757
 BSI,DE,Germany,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-08,1.9473485753191966
 BSI,DE,Germany,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-09,2.2288408333458687
-BSI,DE,Germany,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,2.4036867593073996
+BSI,DE,Germany,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,2.313875588990899
+BSI,DE,Germany,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-11,2.5639942645415026
 BSI,FR,France,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-01,-2.792981743867462
 BSI,FR,France,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-02,-2.2863982884198997
 BSI,FR,France,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-03,-2.0483261090441074
@@ -3028,7 +3042,8 @@ BSI,FR,France,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by se
 BSI,FR,France,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-07,3.8461616566664913
 BSI,FR,France,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-08,3.805950902332844
 BSI,FR,France,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-09,3.5970612886707443
-BSI,FR,France,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,3.7561054684972284
+BSI,FR,France,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,3.7562451969736843
+BSI,FR,France,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-11,4.301616064086478
 BSI,IT,Italy,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-01,-2.105486563146164
 BSI,IT,Italy,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-02,-1.9235916417185361
 BSI,IT,Italy,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-03,-1.4301458806159295
@@ -3230,7 +3245,8 @@ BSI,IT,Italy,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sec
 BSI,IT,Italy,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-07,4.051177347612844
 BSI,IT,Italy,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-08,4.146014228346617
 BSI,IT,Italy,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-09,4.306098807790115
-BSI,IT,Italy,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,4.763304027346815
+BSI,IT,Italy,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,4.762975203153319
+BSI,IT,Italy,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-11,5.142240349548666
 BSI,ES,Spain,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-01,-3.9566527497914894
 BSI,ES,Spain,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-02,-4.073158033653145
 BSI,ES,Spain,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-03,-4.168961055955556
@@ -3432,7 +3448,8 @@ BSI,ES,Spain,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sec
 BSI,ES,Spain,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-07,5.3107239876243995
 BSI,ES,Spain,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-08,5.112233965773161
 BSI,ES,Spain,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-09,5.624338509977345
-BSI,ES,Spain,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,5.587559045979984
+BSI,ES,Spain,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,5.653615846190951
+BSI,ES,Spain,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-11,6.235310432421315
 BSI,NL,Netherlands,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-01,4.270384533096316
 BSI,NL,Netherlands,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-02,4.521871585871451
 BSI,NL,Netherlands,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-03,4.885894420754222
@@ -3635,6 +3652,7 @@ BSI,NL,Netherlands,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending 
 BSI,NL,Netherlands,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-08,8.331124846627969
 BSI,NL,Netherlands,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-09,7.165715812270412
 BSI,NL,Netherlands,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,7.2530741236561225
+BSI,NL,Netherlands,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-11,6.920050744299422
 BSI,BE,Belgium,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-01,-8.967367856900388
 BSI,BE,Belgium,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-02,-9.000968526624842
 BSI,BE,Belgium,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-03,-8.043981268629242
@@ -3836,7 +3854,8 @@ BSI,BE,Belgium,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by s
 BSI,BE,Belgium,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-07,7.445865991998968
 BSI,BE,Belgium,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-08,7.056216792135506
 BSI,BE,Belgium,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-09,7.431114389571913
-BSI,BE,Belgium,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,7.355671779707262
+BSI,BE,Belgium,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,7.4343514256611565
+BSI,BE,Belgium,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-11,7.090092487202626
 BSI,AT,Austria,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-01,-0.5228062744513817
 BSI,AT,Austria,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-02,-0.7517334118157915
 BSI,AT,Austria,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-03,-1.20979161147724
@@ -4039,6 +4058,7 @@ BSI,AT,Austria,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by s
 BSI,AT,Austria,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-08,3.223159302454204
 BSI,AT,Austria,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-09,3.3001272973032236
 BSI,AT,Austria,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,3.4464125011691937
+BSI,AT,Austria,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-11,2.9490880140210063
 BSI,IE,Ireland,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-01,-3.51999395990793
 BSI,IE,Ireland,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-02,-3.1412482573063283
 BSI,IE,Ireland,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-03,-3.6631957475455335
@@ -4241,6 +4261,7 @@ BSI,IE,Ireland,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by s
 BSI,IE,Ireland,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-08,12.681633314569861
 BSI,IE,Ireland,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-09,12.54712865495975
 BSI,IE,Ireland,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,16.1211886517582
+BSI,IE,Ireland,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-11,19.485343407990396
 BSI,PT,Portugal,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-01,1.987036176214363
 BSI,PT,Portugal,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-02,1.8551823300002157
 BSI,PT,Portugal,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-03,1.48978205913044
@@ -4442,7 +4463,8 @@ BSI,PT,Portugal,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by 
 BSI,PT,Portugal,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-07,6.119662279859672
 BSI,PT,Portugal,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-08,5.662314982785688
 BSI,PT,Portugal,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-09,5.676009522336978
-BSI,PT,Portugal,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,5.693324942941036
+BSI,PT,Portugal,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,5.662996500578132
+BSI,PT,Portugal,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-11,5.602947563002947
 BSI,FI,Finland,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-01,-4.4042823051447355
 BSI,FI,Finland,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-02,-4.056525659730125
 BSI,FI,Finland,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-03,-3.6676799579579256
@@ -4645,6 +4667,7 @@ BSI,FI,Finland,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by s
 BSI,FI,Finland,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-08,5.683322817355108
 BSI,FI,Finland,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-09,5.942150458092077
 BSI,FI,Finland,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,5.544351095490518
+BSI,FI,Finland,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-11,6.133256738355408
 BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-01,-7.271751477532673
 BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-02,-4.485270992409385
 BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2010-03,-4.115203639317732
@@ -4840,13 +4863,14 @@ BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by se
 BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-01,11.544009994398351
 BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-02,10.818801245304833
 BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-03,10.870096977778765
-BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-04,10.19513324985606
-BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-05,10.58789838274745
-BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-06,10.986638971392292
-BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-07,10.353049862504736
-BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-08,10.232339330981311
-BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-09,8.938077493772756
-BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,9.15522518214107
+BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-04,10.19381019602903
+BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-05,10.581275013403557
+BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-06,10.964492284484528
+BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-07,10.333655193836222
+BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-08,10.227393004357378
+BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-09,8.915255196916982
+BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-10,9.123303808789984
+BSI,GR,Greece,NFC loans — annual growth rate,NFC_growth,PCT,Bank lending by sector,2026-11,8.431504055482076
 BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-01,4959372.893
 BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-02,4964410.715000001
 BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-03,4977940.189
@@ -5040,15 +5064,16 @@ BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by se
 BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2025-11,6852621.9620860005
 BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2025-12,6861465.018619839
 BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-01,6890427.342627999
-BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-02,6900414.600101001
-BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-03,6921666.158635999
-BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-04,6924855.408792001
-BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-05,6941734.83577644
+BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-02,6900414.600001002
+BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-03,6921659.746935999
+BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-04,6924855.408692
+BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-05,6941734.835776441
 BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-06,6969902.6054183
 BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-07,6996423.415799489
 BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-08,7005309.933654109
-BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-09,7030437.276657681
-BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,7046380.150782409
+BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-09,7030432.276657681
+BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,7045753.286882411
+BSI,U2,Euro area,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-11,7032459.7042186605
 BSI,DE,Germany,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-01,1409894.0
 BSI,DE,Germany,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-02,1407877.0
 BSI,DE,Germany,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-03,1410246.0
@@ -5250,7 +5275,8 @@ BSI,DE,Germany,Household loans — outstanding,HH_total,EUR,Bank lending by sect
 BSI,DE,Germany,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-07,2119834.0
 BSI,DE,Germany,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-08,2123894.0
 BSI,DE,Germany,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-09,2130579.0
-BSI,DE,Germany,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,2130669.0
+BSI,DE,Germany,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,2130673.0
+BSI,DE,Germany,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-11,2102874.0
 BSI,FR,France,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-01,953698.0
 BSI,FR,France,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-02,955682.0
 BSI,FR,France,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-03,961853.0
@@ -5452,7 +5478,8 @@ BSI,FR,France,Household loans — outstanding,HH_total,EUR,Bank lending by secto
 BSI,FR,France,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-07,1585734.0
 BSI,FR,France,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-08,1583211.0
 BSI,FR,France,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-09,1585823.0
-BSI,FR,France,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,1587650.0
+BSI,FR,France,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,1587709.0
+BSI,FR,France,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-11,1588807.0
 BSI,IT,Italy,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-01,499816.0
 BSI,IT,Italy,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-02,502586.0
 BSI,IT,Italy,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-03,506552.0
@@ -5654,7 +5681,8 @@ BSI,IT,Italy,Household loans — outstanding,HH_total,EUR,Bank lending by sector
 BSI,IT,Italy,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-07,696988.0
 BSI,IT,Italy,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-08,696173.0
 BSI,IT,Italy,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-09,699907.0
-BSI,IT,Italy,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,702356.0
+BSI,IT,Italy,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,701608.0
+BSI,IT,Italy,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-11,704652.0
 BSI,ES,Spain,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-01,875641.0
 BSI,ES,Spain,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-02,874936.0
 BSI,ES,Spain,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-03,873521.0
@@ -5856,7 +5884,8 @@ BSI,ES,Spain,Household loans — outstanding,HH_total,EUR,Bank lending by sector
 BSI,ES,Spain,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-07,714583.0
 BSI,ES,Spain,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-08,714988.0
 BSI,ES,Spain,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-09,717512.0
-BSI,ES,Spain,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,720979.0
+BSI,ES,Spain,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,720980.0
+BSI,ES,Spain,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-11,723988.0
 BSI,NL,Netherlands,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-01,426202.0
 BSI,NL,Netherlands,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-02,428566.0
 BSI,NL,Netherlands,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-03,429893.0
@@ -6059,6 +6088,7 @@ BSI,NL,Netherlands,Household loans — outstanding,HH_total,EUR,Bank lending by 
 BSI,NL,Netherlands,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-08,678061.0
 BSI,NL,Netherlands,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-09,681139.0
 BSI,NL,Netherlands,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,683989.0
+BSI,NL,Netherlands,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-11,686217.0
 BSI,BE,Belgium,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-01,105061.0
 BSI,BE,Belgium,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-02,105360.0
 BSI,BE,Belgium,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-03,106668.0
@@ -6260,7 +6290,8 @@ BSI,BE,Belgium,Household loans — outstanding,HH_total,EUR,Bank lending by sect
 BSI,BE,Belgium,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-07,278676.0
 BSI,BE,Belgium,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-08,279559.0
 BSI,BE,Belgium,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-09,280253.0
-BSI,BE,Belgium,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,281077.0
+BSI,BE,Belgium,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,281134.0
+BSI,BE,Belgium,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-11,281702.0
 BSI,AT,Austria,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-01,133745.0
 BSI,AT,Austria,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-02,133603.0
 BSI,AT,Austria,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-03,134980.0
@@ -6463,6 +6494,7 @@ BSI,AT,Austria,Household loans — outstanding,HH_total,EUR,Bank lending by sect
 BSI,AT,Austria,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-08,198566.0
 BSI,AT,Austria,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-09,199691.0
 BSI,AT,Austria,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,199468.0
+BSI,AT,Austria,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-11,199955.0
 BSI,IE,Ireland,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-01,142756.0
 BSI,IE,Ireland,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-02,142102.0
 BSI,IE,Ireland,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-03,140322.0
@@ -6665,6 +6697,7 @@ BSI,IE,Ireland,Household loans — outstanding,HH_total,EUR,Bank lending by sect
 BSI,IE,Ireland,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-08,116804.0
 BSI,IE,Ireland,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-09,117566.0
 BSI,IE,Ireland,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,118118.0
+BSI,IE,Ireland,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-11,118860.0
 BSI,PT,Portugal,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-01,139267.0
 BSI,PT,Portugal,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-02,139640.0
 BSI,PT,Portugal,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-03,140106.0
@@ -6866,7 +6899,8 @@ BSI,PT,Portugal,Household loans — outstanding,HH_total,EUR,Bank lending by sec
 BSI,PT,Portugal,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-07,156038.74
 BSI,PT,Portugal,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-08,157420.9
 BSI,PT,Portugal,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-09,158769.06999999998
-BSI,PT,Portugal,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,160110.29
+BSI,PT,Portugal,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,160110.59999999998
+BSI,PT,Portugal,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-11,161317.99
 BSI,FI,Finland,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-01,98595.0
 BSI,FI,Finland,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-02,98833.0
 BSI,FI,Finland,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-03,99193.0
@@ -7069,6 +7103,7 @@ BSI,FI,Finland,Household loans — outstanding,HH_total,EUR,Bank lending by sect
 BSI,FI,Finland,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-08,143044.0
 BSI,FI,Finland,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-09,143080.0
 BSI,FI,Finland,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,143211.0
+BSI,FI,Finland,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-11,143137.0
 BSI,GR,Greece,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-01,97776.0
 BSI,GR,Greece,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-02,97274.0
 BSI,GR,Greece,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2010-03,96488.0
@@ -7271,6 +7306,7 @@ BSI,GR,Greece,Household loans — outstanding,HH_total,EUR,Bank lending by secto
 BSI,GR,Greece,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-08,37814.0
 BSI,GR,Greece,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-09,37798.0
 BSI,GR,Greece,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-10,37798.0
+BSI,GR,Greece,Household loans — outstanding,HH_total,EUR,Bank lending by sector,2026-11,37946.0
 BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-01,1.640257638645437
 BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-02,1.843386017386761
 BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-03,2.2106610501824386
@@ -7463,16 +7499,17 @@ BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by s
 BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2025-10,2.5995036237195013
 BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2025-11,2.683702700081203
 BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2025-12,2.805564612670186
-BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-01,2.764615200232212
-BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-02,2.7990331037593297
-BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-03,2.9251336017824814
-BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-04,2.957923885276248
-BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-05,2.99350100448903
-BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-06,2.8935115642262588
-BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-07,3.1022330718317725
-BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-08,3.12565440358048
-BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-09,3.1118934623399763
-BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,3.222976312508985
+BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-01,2.764615202139109
+BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-02,2.799033103790438
+BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-03,2.9250383344251674
+BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-04,2.957923924302941
+BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-05,2.993501043566793
+BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-06,2.893511603461052
+BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-07,3.1022330753913474
+BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-08,3.125654348072482
+BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-09,3.111805800960754
+BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,3.231399519654299
+BSI,U2,Euro area,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-11,3.020720069482996
 BSI,DE,Germany,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-01,0.4785132491820221
 BSI,DE,Germany,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-02,0.37190872159462707
 BSI,DE,Germany,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-03,0.5274767966822136
@@ -7674,7 +7711,8 @@ BSI,DE,Germany,Household loans — growth rate,HH_growth,PCT,Bank lending by sec
 BSI,DE,Germany,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-07,2.188160027569297
 BSI,DE,Germany,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-08,2.12912844613784
 BSI,DE,Germany,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-09,2.1590120754851894
-BSI,DE,Germany,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,2.071736370295807
+BSI,DE,Germany,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,2.1295092510677627
+BSI,DE,Germany,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-11,1.9781791415894645
 BSI,FR,France,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-01,3.2897880811892266
 BSI,FR,France,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-02,3.5829802976069747
 BSI,FR,France,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-03,3.938581428217902
@@ -7876,7 +7914,8 @@ BSI,FR,France,Household loans — growth rate,HH_growth,PCT,Bank lending by sect
 BSI,FR,France,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-07,0.8977054417830699
 BSI,FR,France,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-08,0.887653218464135
 BSI,FR,France,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-09,0.7754485268504085
-BSI,FR,France,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,1.3760790921790944
+BSI,FR,France,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,1.3798457575430634
+BSI,FR,France,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-11,1.4055284301522475
 BSI,IT,Italy,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-01,6.6095450630690555
 BSI,IT,Italy,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-02,7.526453074702877
 BSI,IT,Italy,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-03,7.702502807311795
@@ -8078,7 +8117,8 @@ BSI,IT,Italy,Household loans — growth rate,HH_growth,PCT,Bank lending by secto
 BSI,IT,Italy,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-07,2.8951892626219777
 BSI,IT,Italy,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-08,3.159430789654416
 BSI,IT,Italy,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-09,3.2886744414734714
-BSI,IT,Italy,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,3.2684996265262
+BSI,IT,Italy,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,3.1585361425998437
+BSI,IT,Italy,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-11,3.2751188715405055
 BSI,ES,Spain,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-01,0.005316386611098345
 BSI,ES,Spain,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-02,0.19755027237156053
 BSI,ES,Spain,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-03,0.5196242585727484
@@ -8280,7 +8320,8 @@ BSI,ES,Spain,Household loans — growth rate,HH_growth,PCT,Bank lending by secto
 BSI,ES,Spain,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-07,4.984095754071305
 BSI,ES,Spain,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-08,4.937768381699126
 BSI,ES,Spain,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-09,5.039244970410661
-BSI,ES,Spain,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,5.0100031315126525
+BSI,ES,Spain,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,5.01029532311541
+BSI,ES,Spain,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-11,3.3559436140989662
 BSI,NL,Netherlands,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-01,0.8521913477386844
 BSI,NL,Netherlands,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-02,1.4729713976314507
 BSI,NL,Netherlands,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-03,3.4332169762790743
@@ -8483,6 +8524,7 @@ BSI,NL,Netherlands,Household loans — growth rate,HH_growth,PCT,Bank lending by
 BSI,NL,Netherlands,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-08,5.764560488066661
 BSI,NL,Netherlands,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-09,5.537527448338775
 BSI,NL,Netherlands,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,5.453425726943273
+BSI,NL,Netherlands,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-11,5.434219359137815
 BSI,BE,Belgium,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-01,-2.535434080857113
 BSI,BE,Belgium,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-02,-2.68118578092591
 BSI,BE,Belgium,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-03,-1.9833959363268594
@@ -8684,7 +8726,8 @@ BSI,BE,Belgium,Household loans — growth rate,HH_growth,PCT,Bank lending by sec
 BSI,BE,Belgium,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-07,4.177190935891684
 BSI,BE,Belgium,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-08,4.271710946099683
 BSI,BE,Belgium,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-09,4.109288334078398
-BSI,BE,Belgium,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,3.9777752204132266
+BSI,BE,Belgium,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,3.9984967975994268
+BSI,BE,Belgium,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-11,3.5316778266932136
 BSI,AT,Austria,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-01,1.396347812898835
 BSI,AT,Austria,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-02,1.4923340347011704
 BSI,AT,Austria,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-03,1.3441142701659192
@@ -8887,6 +8930,7 @@ BSI,AT,Austria,Household loans — growth rate,HH_growth,PCT,Bank lending by sec
 BSI,AT,Austria,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-08,2.1886954160506455
 BSI,AT,Austria,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-09,2.154086424448498
 BSI,AT,Austria,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,2.1384097452876727
+BSI,AT,Austria,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-11,2.2886857403006333
 BSI,IE,Ireland,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-01,-5.946534986233165
 BSI,IE,Ireland,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-02,-6.11177433001564
 BSI,IE,Ireland,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-03,-5.289318467245341
@@ -9089,6 +9133,7 @@ BSI,IE,Ireland,Household loans — growth rate,HH_growth,PCT,Bank lending by sec
 BSI,IE,Ireland,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-08,5.259384342326512
 BSI,IE,Ireland,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-09,5.156512107390454
 BSI,IE,Ireland,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,5.185056822122558
+BSI,IE,Ireland,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-11,5.467913406216107
 BSI,PT,Portugal,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-01,4.012098398731601
 BSI,PT,Portugal,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-02,4.028013095212812
 BSI,PT,Portugal,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-03,4.075047456458036
@@ -9290,7 +9335,8 @@ BSI,PT,Portugal,Household loans — growth rate,HH_growth,PCT,Bank lending by se
 BSI,PT,Portugal,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-07,10.631380157136604
 BSI,PT,Portugal,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-08,10.835215985945101
 BSI,PT,Portugal,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-09,10.80497300977925
-BSI,PT,Portugal,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,10.811303419102192
+BSI,PT,Portugal,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,10.811517952310613
+BSI,PT,Portugal,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-11,10.770049495250245
 BSI,FI,Finland,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-01,5.5542369223998245
 BSI,FI,Finland,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-02,5.555822316338843
 BSI,FI,Finland,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-03,5.492117760697202
@@ -9493,6 +9539,7 @@ BSI,FI,Finland,Household loans — growth rate,HH_growth,PCT,Bank lending by sec
 BSI,FI,Finland,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-08,0.10380669851890456
 BSI,FI,Finland,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-09,0.17584871892246667
 BSI,FI,Finland,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,0.26273023745611024
+BSI,FI,Finland,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-11,0.15305490041905845
 BSI,GR,Greece,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-01,2.111271457230912
 BSI,GR,Greece,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-02,1.6096994601765502
 BSI,GR,Greece,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2010-03,0.5066911380144257
@@ -9695,6 +9742,7 @@ BSI,GR,Greece,Household loans — growth rate,HH_growth,PCT,Bank lending by sect
 BSI,GR,Greece,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-08,1.7226610282639498
 BSI,GR,Greece,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-09,1.7767414399243897
 BSI,GR,Greece,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-10,1.9185842011399057
+BSI,GR,Greece,Household loans — growth rate,HH_growth,PCT,Bank lending by sector,2026-11,1.9672464387751276
 BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2010-01,4545385.0
 BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2010-02,4568331.0
 BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2010-03,4580958.0
@@ -9887,7 +9935,7 @@ BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2025-09,109
 BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2025-10,11004142.0
 BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2025-11,11028865.0
 BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2025-12,11089857.0
-BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2026-01,11196458.0
+BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2026-01,11196457.0
 BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2026-02,11213180.0
 BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2026-03,11277711.0
 BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2026-04,11278844.0
@@ -9895,8 +9943,9 @@ BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2026-05,112
 BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2026-06,11321746.0
 BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2026-07,11307088.0
 BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2026-08,11313495.0
-BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2026-09,11340075.0
-BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2026-10,11381439.0
+BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2026-09,11340046.0
+BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2026-10,11379508.0
+BSI,U2,Euro area,M1 — outstanding,M1,EUR,"Money, credit & banking",2026-11,11385744.0
 BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2010-01,9324051.0
 BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2010-02,9323604.0
 BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2010-03,9332304.0
@@ -10077,28 +10126,29 @@ BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2024-09,165
 BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2024-10,16584030.0
 BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2024-11,16681517.0
 BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2024-12,16762952.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-01,16768372.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-02,16832299.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-03,16829372.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-04,16886816.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-05,16915860.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-06,16922452.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-07,16929655.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-08,16934259.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-09,16986499.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-10,17081524.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-11,17168253.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-12,17194731.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-01,17312793.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-02,17342670.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-03,17439937.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-04,17451341.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-05,17521042.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-06,17616678.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-01,16768353.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-02,16832280.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-03,16829354.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-04,16886797.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-05,16915842.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-06,16922434.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-07,16929636.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-08,16934240.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-09,16986481.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-10,17081506.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-11,17168234.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2025-12,17194713.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-01,17315916.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-02,17343853.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-03,17439944.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-04,17451322.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-05,17521020.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-06,17616657.0
 BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-07,17637772.0
 BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-08,17661800.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-09,17717521.0
-BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-10,17764067.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-09,17717506.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-10,17768402.0
+BSI,U2,Euro area,M3 — outstanding,M3,EUR,"Money, credit & banking",2026-11,17764057.0
 FM,U2,Euro area,Euribor 1-month,EURIBOR1M,PCT,Interest rates,2010-01,0.437
 FM,U2,Euro area,Euribor 1-month,EURIBOR1M,PCT,Interest rates,2010-02,0.42145
 FM,U2,Euro area,Euribor 1-month,EURIBOR1M,PCT,Interest rates,2010-03,0.4061739
@@ -17118,6 +17168,7 @@ FM,U2,Euro area,ECB main refinancing rate,ECB_MRR,PCT,ECB policy rates,2026-12-2
 FM,U2,Euro area,ECB main refinancing rate,ECB_MRR,PCT,ECB policy rates,2026-12-27,2.9
 FM,U2,Euro area,ECB main refinancing rate,ECB_MRR,PCT,ECB policy rates,2026-12-28,2.9
 FM,U2,Euro area,ECB main refinancing rate,ECB_MRR,PCT,ECB policy rates,2026-12-29,2.9
+FM,U2,Euro area,ECB main refinancing rate,ECB_MRR,PCT,ECB policy rates,2026-12-30,2.9
 FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2010-01-01,0.25
 FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2010-01-02,0.25
 FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2010-01-03,0.25
@@ -23325,6 +23376,7 @@ FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2026-12-2
 FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2026-12-27,2.75
 FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2026-12-28,2.75
 FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2026-12-29,2.75
+FM,U2,Euro area,ECB deposit facility rate,ECB_DFR,PCT,ECB policy rates,2026-12-30,2.75
 FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2010-01-01,1.75
 FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2010-01-02,1.75
 FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2010-01-03,1.75
@@ -29532,6 +29584,7 @@ FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2026-12-2
 FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2026-12-27,3.15
 FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2026-12-28,3.15
 FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2026-12-29,3.15
+FM,U2,Euro area,ECB marginal lending rate,ECB_MLF,PCT,ECB policy rates,2026-12-30,3.15
 MIR,U2,Euro area,NFC lending rate — new business,NFC_rate_new,PCT,Interest rates,2010-01,2.78
 MIR,U2,Euro area,NFC lending rate — new business,NFC_rate_new,PCT,Interest rates,2010-02,2.77
 MIR,U2,Euro area,NFC lending rate — new business,NFC_rate_new,PCT,Interest rates,2010-03,2.75
